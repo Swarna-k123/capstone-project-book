@@ -1,0 +1,42 @@
+<%- include('partials/header.ejs'); %>
+
+<h1>My Book Notes</h1>
+
+<a href="/add">
+  <button class="add-btn">Add New Book</button>
+</a>
+
+<div class="container">
+
+  <% books.forEach(book => { %>
+
+    <div class="book">
+
+      <img src="<%= book.cover_url %>">
+
+      <h2><%= book.title %></h2>
+
+      <p class="author"><%= book.author %></p>
+
+      <p class="rating">⭐ <%= book.rating %> / 5</p>
+
+      <p class="notes"><%= book.notes %></p>
+
+      <div class="buttons">
+        <a href="/edit/<%= book.id %>">
+          <button class="edit-btn">Edit</button>
+        </a>
+
+        <form action="/delete" method="POST">
+          <input type="hidden" name="id" value="<%= book.id %>">
+          <button class="delete-btn">Delete</button>
+        </form>
+      </div>
+
+    </div>
+
+  <% }) %>
+
+</div>
+
+<%- include('partials/footer.ejs'); %>

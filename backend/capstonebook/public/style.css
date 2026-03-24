@@ -1,0 +1,97 @@
+
+/* Page */
+body {
+  background: #f5f6fa;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Add button */
+.add-btn {
+  display: block;
+  margin: 0 auto 30px auto;
+  padding: 10px 18px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* MAIN CONTAINER – one line only */
+.container {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;      /* allows horizontal scroll */
+  padding-bottom: 10px;
+}
+
+/* Book card */
+.book {
+  min-width: 220px;      /* important – prevents vertical stacking */
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Image */
+.book img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Author */
+.author {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+/* Rating */
+.rating {
+  font-weight: bold;
+  color: #e67e22;
+  margin-bottom: 8px;
+}
+
+/* Notes */
+.notes {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* Buttons below book */
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons */
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Edit */
+.edit-btn {
+  background: #3498db;
+  color: white;
+}
+
+/* Delete */
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+}

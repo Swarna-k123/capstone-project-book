@@ -1,0 +1,12 @@
+<%- include('partials/header.ejs'); %>
+
+<form action="/add" method="POST">
+  <input name="title" placeholder="Book title">
+  <input name="author" placeholder="Author">
+  <input name="rating" placeholder="Rating">
+  <input type="date" name="date_read">
+  <textarea name="notes"></textarea>
+  <button>Add Book</button>
+</form>
+
+<%- include('partials/footer.ejs'); %>
